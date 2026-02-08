@@ -1,0 +1,12 @@
+site_name: test-generator
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.expand
+
+nav:
+  - Welcome: index.md
+  - Research: research.md
+  - CV: cv.md
+  - Contact: contact.md
